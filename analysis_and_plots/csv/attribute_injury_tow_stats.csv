@@ -1,0 +1,8 @@
+dominant_attribute,incidents,injuries,towed,injury_%,tow_%
+Motion-Planning Issue,380,31,66,8.2,17.4
+Inaccurate Object Detection,128,8,6,6.2,4.7
+Software Issue,24,0,0,0.0,0.0
+Other Road User,9,0,0,0.0,0.0
+Failure to Yield/Give Priority to Another Road User,6,0,0,0.0,0.0
+Hardware Issue,5,0,0,0.0,0.0
+Incorrect Behavior/Trajectory Estimation of Other Road Users,5,0,0,0.0,0.0

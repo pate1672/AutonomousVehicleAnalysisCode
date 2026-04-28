@@ -1,0 +1,11 @@
+{
+  "total_rows": 8420,
+  "exact_unique_descriptions": 300,
+  "normalized_unique_descriptions": 297,
+  "review_key_unique_descriptions": 296,
+  "input_files": [
+    "/mnt/c/Users/devmp/OneDrive/Documents/ECE60872/2022/2022-Autonomous-Vehicle-Disengagement-Reports-CSV.csv",
+    "/mnt/c/Users/devmp/OneDrive/Documents/ECE60872/2022/2021-22-Autonomous-Vehicle-Disengagement-Reports-CSV-first-time-filers.csv"
+  ],
+  "similarity_threshold": 0.85
+}

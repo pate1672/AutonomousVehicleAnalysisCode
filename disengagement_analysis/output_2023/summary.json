@@ -1,0 +1,12 @@
+{
+  "total_rows": 6584,
+  "exact_unique_descriptions": 312,
+  "normalized_unique_descriptions": 311,
+  "review_key_unique_descriptions": 311,
+  "input_files": [
+    "/mnt/c/Users/devmp/OneDrive/Documents/ECE60872/2023/2023-Autonomous-Vehicle-Disengagement-Reports-CSV.csv",
+    "/mnt/c/Users/devmp/OneDrive/Documents/ECE60872/2023/2023-Autonomous-Vehicle-Disengagement-Reports-CSVdriverless.csv",
+    "/mnt/c/Users/devmp/OneDrive/Documents/ECE60872/2023/2022-23-Autonomous-Vehicle-Disengagement-Reports-CSVfirst-time-filers.csv"
+  ],
+  "similarity_threshold": 0.85
+}

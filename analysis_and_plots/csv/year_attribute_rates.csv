@@ -1,0 +1,6 @@
+year,Another Vehicle Making an Illegal Maneuver,Braking Issue,Failure to Yield/Give Priority to Another Road User,Hardware Issue,Inaccurate Car Detection,Inaccurate Object Detection,Incorrect Behavior/Trajectory Estimation of Other Road Users,Incorrect Self Trajectory Plan,Lane Detection Issue,Lane-Keeping Issue,Mapping Discrepancy,Motion-Planning Issue,Obstacle in Path,Other Road User,Software Issue,System Performance Issue,Unexpected Road Conditions,User Behaving Poorly
+2021,0.0,0.0,2.02,12.12,0.0,24.24,6.06,2.02,0.0,0.0,4.04,21.21,0.0,5.05,23.23,0.0,0.0,0.0
+2022,3.54,0.0,0.88,0.88,1.77,41.59,4.42,1.77,0.0,0.0,4.42,35.4,0.0,4.42,0.88,0.0,0.0,0.0
+2023,0.5,0.0,0.0,0.5,0.0,23.38,5.97,0.0,0.0,0.0,0.0,44.78,0.5,1.99,22.39,0.0,0.0,0.0
+2024,0.32,3.54,1.29,0.0,0.0,11.9,0.32,0.96,4.82,2.25,0.0,69.45,0.0,0.32,1.29,0.32,0.64,2.57
+2025,0.0,0.0,2.56,0.51,0.0,18.46,0.0,0.0,0.0,0.0,0.0,75.9,0.0,0.26,1.54,0.0,0.0,0.0

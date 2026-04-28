@@ -1,0 +1,35 @@
+category,category_total_count,category_percent_of_all_reports,attribute,attribute_count,percent_of_category,percent_of_all_reports
+Localization,319,11.78,Mapping Discrepancy,291,91.22,11.16
+Localization,319,11.78,Lane Detection Issue,4,1.25,0.15
+Localization,319,11.78,Navigation/Localization Issue,7,2.19,0.27
+Localization,319,11.78,Positioning Error/Discrepancy,17,5.33,0.65
+Perception,523,19.31,Inaccurate Object Detection,197,42.18,7.55
+Perception,523,19.31,Inaccurate Traffic-Light Detection at Intersection,84,17.99,3.22
+Perception,523,19.31,Inaccurate Road/Road-Lines Perception,2,0.43,0.08
+Perception,523,19.31,Lane Detection Issue,26,5.57,1.0
+Perception,523,19.31,Sensor Issue,131,28.05,5.02
+Perception,523,19.31,Inaccurate Car Detection,14,3.0,0.54
+Perception,523,19.31,Inaccurate Traffic-Sign Detection at Intersection,6,1.28,0.23
+Perception,523,19.31,Inaccurate Traffic-Light or Stop-Line Perception,7,1.5,0.27
+Prediction,107,3.95,Incorrect Behavior/Trajectory Estimation of Other Road Users,107,100.0,4.1
+Planning,730,26.96,Motion-Planning Issue,195,26.71,7.48
+Planning,730,26.96,Failure to Yield/Give Priority to Another Road User,41,5.62,1.57
+Planning,730,26.96,Traffic Situation,101,13.84,3.87
+Planning,730,26.96,Inaccurate Path Planning,25,3.42,0.96
+Planning,730,26.96,Incorrect Self Trajectory Plan,283,38.77,10.85
+Planning,730,26.96,Lane-Change Planning Issue,85,11.64,3.26
+Control,182,6.72,Lane-Keeping Issue,37,21.76,1.42
+Control,182,6.72,Maneuver Issue,1,0.59,0.04
+Control,182,6.72,Maintaining Desired Path,15,8.82,0.58
+Control,182,6.72,Braking Issue,14,8.24,0.54
+Control,182,6.72,Speed Control,10,5.88,0.38
+Control,182,6.72,Acceleration Issue,1,0.59,0.04
+Control,182,6.72,Steering Issue,92,54.12,3.53
+System,377,13.92,Hardware Issue,68,19.15,2.61
+System,377,13.92,Software Issue,284,80.0,10.89
+System,377,13.92,System Performance Issue,3,0.85,0.12
+Non-ADS Factors,469,17.32,Other Road User,155,33.7,5.94
+Non-ADS Factors,469,17.32,Obstacle in Path,177,38.48,6.79
+Non-ADS Factors,469,17.32,Construction Zone,12,2.61,0.46
+Non-ADS Factors,469,17.32,Another Vehicle Making an Illegal Maneuver,43,9.35,1.65
+Non-ADS Factors,469,17.32,User Behaving Poorly,73,15.87,2.8

@@ -1,0 +1,34 @@
+table7_category,table7_attribute,count,percent_of_category,percent_of_all_reports
+Localization,Mapping Discrepancy,299,60.04,4.55
+Localization,Lane Detection Issue,101,20.28,1.54
+Localization,Navigation/Localization Issue,55,11.04,0.84
+Localization,Positioning Error/Discrepancy,43,8.63,0.65
+Perception,Inaccurate Object Detection,277,32.59,4.22
+Perception,Inaccurate Traffic-Light Detection at Intersection,20,2.35,0.3
+Perception,Inaccurate Road/Road-Lines Perception,8,0.94,0.12
+Perception,Lane Detection Issue,380,44.71,5.78
+Perception,Sensor Issue,18,2.12,0.27
+Perception,Inaccurate Car Detection,37,4.35,0.56
+Perception,Inaccurate Traffic-Light or Stop-Line Perception,110,12.94,1.67
+Prediction,Incorrect Behavior/Trajectory Estimation of Other Road Users,1957,100.0,29.78
+Planning,Motion-Planning Issue,316,44.38,4.81
+Planning,Failure to Yield/Give Priority to Another Road User,55,7.72,0.84
+Planning,Inaccurate Path Planning,11,1.54,0.17
+Planning,Incorrect Self Trajectory Plan,298,41.85,4.54
+Planning,Lane-Change Planning Issue,32,4.49,0.49
+Control,Lane-Keeping Issue,356,53.78,5.42
+Control,Maneuver Issue,1,0.15,0.02
+Control,Braking Issue,271,40.94,4.12
+Control,Speed Control,11,1.66,0.17
+Control,Acceleration Issue,18,2.72,0.27
+Control,Steering Issue,5,0.76,0.08
+System,Hardware Issue,678,44.66,10.32
+System,Software Issue,679,44.73,10.33
+System,System Performance Issue,105,6.92,1.6
+System,Sensor Input Delay,56,3.69,0.85
+Non-ADS Factors,Other Road User,248,66.31,3.77
+Non-ADS Factors,Unexpected Road Conditions,66,17.65,1.0
+Non-ADS Factors,Obstacle in Path,31,8.29,0.47
+Non-ADS Factors,Construction Zone,1,0.27,0.02
+Non-ADS Factors,Another Vehicle Making an Illegal Maneuver,27,7.22,0.41
+Non-ADS Factors,User Behaving Poorly,1,0.27,0.02
